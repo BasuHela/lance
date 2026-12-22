@@ -804,6 +804,7 @@ async fn check_commit_window<'a>(
             source,
             registered,
             since_version,
+            None,
             tracer.as_mut(),
         )
         .await?;
